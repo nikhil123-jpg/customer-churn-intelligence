@@ -7,3 +7,4 @@ joblib
 matplotlib
 seaborn
 scipy
+plotly==7.3.0
