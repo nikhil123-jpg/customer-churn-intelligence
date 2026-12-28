@@ -1,0 +1,17 @@
+CUSTOMER CHURN - EDA SUMMARY
+===================================
+Total customers: 7032
+Total features: 22
+Churned customers: 1869
+Retained customers: 5163
+Churn rate: 26.58%
+Retention rate: 73.42%
+
+Average tenure:
+32.42 months
+
+Average monthly charges:
+64.80
+
+Average total charges:
+2283.30
